@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+body {
+    background-color: #8fcbff;
+    font-family: "Luckiest Guy", cursive;
+    text-align: center;
+    margin-top: 50px;
+    height: 100vh;               
+    margin: 0;
+    
+    display: flex;               
+    justify-content: center;    
+    align-items: center;  
+}
+.container {
+    max-width: 600px;
+    margin-top: 50px;
+}
+.card {
+    background-color: #fff3e0;
+    padding: 30px;
+    border-radius: 10px;
+}
+.btn-custom {
+    background-color: #7ec0fa;
+    color: whitesmoke;
+    border: none;
+    font-weight: bold;
+}
+.btn-custom:hover {
+    background-color: #7ec0fa;
+}
+.quote-text {
+    font-size: 1.5rem;
+    font-style: italic;
+    color: #5f6368;
+    margin-top: 20px;
+    animation: fadeIn 1s ease-in-out;
+}
